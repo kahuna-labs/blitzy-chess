@@ -1,0 +1,4 @@
+.PHONY: tablebase-download
+
+tablebase-download:
+	$(PYTHON) -m backend.engine.syzygy_downloader

@@ -1,0 +1,6 @@
+.PHONY: start
+
+start:
+	$(PYTHON) -m backend.app.main --built-serving
+
+# 

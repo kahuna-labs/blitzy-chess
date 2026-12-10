@@ -1,0 +1,4 @@
+# Compatibility epoch: package releases uploaded before 2025-01-01.
+playwright==1.49.1
+pip==24.3.1
+typing-extensions==4.12.2

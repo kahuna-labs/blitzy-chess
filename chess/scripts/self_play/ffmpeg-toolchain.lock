@@ -1,0 +1,7 @@
+version=7.1
+source_url=https://ffmpeg.org/releases/ffmpeg-7.1.tar.xz
+sha256=40973d44970dbc83ef302b0609f2e74982be2d85916dd2ee7472d30678a7abe6
+configure_args=--prefix=${FFMPEG_PREFIX} --disable-debug --disable-doc --disable-ffplay --disable-shared --enable-static
+build_tools=gcc-13.3.0,make-4.3,nasm-2.16.01
+install_target=ffmpeg
+install_path=/usr/local/bin/ffmpeg

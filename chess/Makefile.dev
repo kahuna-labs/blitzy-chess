@@ -1,0 +1,4 @@
+.PHONY: dev
+
+dev:
+	$(PYTHON) -m scripts.run_development --npm-command "$(NPM)"

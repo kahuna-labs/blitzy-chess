@@ -1,0 +1,43 @@
+{
+  "name": "chess-browser-client",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "npm@10.8.2",
+  "engines": {
+    "node": ">=20.18.1 <21",
+    "npm": "10.8.2"
+  },
+  "overrides": {
+    "three-mesh-bvh": "0.8.0"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "eslint src vite.config.ts vite.proxy.config.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@react-three/drei": "9.117.3",
+    "@react-three/fiber": "8.17.10",
+    "chess.js": "1.0.0",
+    "react": "18.3.1",
+    "react-chessboard": "4.7.2",
+    "react-dom": "18.3.1",
+    "react-router-dom": "6.28.1",
+    "three": "0.170.0",
+    "zustand": "4.5.5"
+  },
+  "devDependencies": {
+    "@types/node": "22.10.1",
+    "@types/react": "18.3.12",
+    "@types/react-dom": "18.3.1",
+    "@types/three": "0.170.0",
+    "autoprefixer": "10.4.20",
+    "eslint": "9.17.0",
+    "postcss": "8.4.49",
+    "tailwindcss": "3.4.16",
+    "typescript": "5.7.2",
+    "typescript-eslint": "8.18.0",
+    "vite": "5.4.11"
+  }
+}

@@ -1,0 +1,1025 @@
+YouTube chapters
+00:00 Self-play
+
+Commentary
+00:08 Ply 1
+[00:08] Selected the move supplied by the Polyglot opening book.
+Evaluation (centipawns): material_cp=0, piece_square_cp=0, pawn_structure_cp=0, king_safety_cp=0, mobility_cp=0, total_cp=0
+Alternatives:
+
+00:14 Ply 2
+[00:14] Selected the move supplied by the Polyglot opening book.
+Evaluation (centipawns): material_cp=0, piece_square_cp=24, pawn_structure_cp=0, king_safety_cp=0, mobility_cp=4, total_cp=28
+Alternatives:
+
+00:21 Ply 3
+[00:21] Selected the move supplied by the Polyglot opening book.
+Evaluation (centipawns): material_cp=0, piece_square_cp=17, pawn_structure_cp=0, king_safety_cp=0, mobility_cp=4, total_cp=21
+Alternatives:
+
+00:27 Ply 4
+[00:27] Selected the move supplied by the Polyglot opening book.
+Evaluation (centipawns): material_cp=0, piece_square_cp=24, pawn_structure_cp=0, king_safety_cp=0, mobility_cp=4, total_cp=28
+Alternatives:
+
+00:34 Ply 5
+[00:34] Selected b2b4 after a completed search through depth 4, with a score of +23 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=0, piece_square_cp=17, pawn_structure_cp=0, king_safety_cp=0, mobility_cp=4, total_cp=21
+Alternatives:
+1. a2a4 (score_cp=21)
+2. a1b1 (score_cp=19)
+3. e2e4 (score_cp=19)
+
+00:40 Ply 6
+[00:40] Selected a7a5 after a completed search through depth 4, with a score of -9 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=0, piece_square_cp=31, pawn_structure_cp=0, king_safety_cp=0, mobility_cp=10, total_cp=41
+Alternatives:
+1. d8b6 (score_cp=-14)
+2. e7e6 (score_cp=-19)
+3. c6c5 (score_cp=-22)
+
+00:47 Ply 7
+[00:47] Selected a1b1 after a completed search through depth 4, with a score of -12 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=0, piece_square_cp=17, pawn_structure_cp=0, king_safety_cp=0, mobility_cp=8, total_cp=25
+Alternatives:
+1. c1a3 (score_cp=-13)
+2. c1b2 (score_cp=-15)
+3. b4a5 (score_cp=-17)
+
+00:54 Ply 8
+[00:54] Selected a5b4 after a completed search through depth 4, with a score of -3 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=0, piece_square_cp=17, pawn_structure_cp=0, king_safety_cp=0, mobility_cp=10, total_cp=27
+Alternatives:
+1. d8b6 (score_cp=-4)
+2. e7e6 (score_cp=-4)
+3. b8a6 (score_cp=-5)
+
+01:00 Ply 9
+[01:00] Selected b1b4 after a completed search through depth 4, with a score of -15 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=-100, piece_square_cp=-8, pawn_structure_cp=2, king_safety_cp=0, mobility_cp=-4, total_cp=-110
+Alternatives:
+1. c3e4 (score_cp=-69)
+2. c3b5 (score_cp=-104)
+3. c1b2 (score_cp=-110)
+
+01:07 Ply 10
+[01:07] Selected b8a6 after a completed search through depth 4, with a score of -7 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=0, piece_square_cp=21, pawn_structure_cp=-10, king_safety_cp=0, mobility_cp=20, total_cp=31
+Alternatives:
+1. g8f6 (score_cp=-7)
+2. e7e6 (score_cp=-8)
+3. b7b5 (score_cp=-9)
+
+01:14 Ply 11
+[01:14] Selected b4b2 after a completed search through depth 4, with a score of -17 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=0, piece_square_cp=13, pawn_structure_cp=-10, king_safety_cp=0, mobility_cp=24, total_cp=27
+Alternatives:
+1. b4h4 (score_cp=-17)
+2. b4d4 (score_cp=-18)
+3. b4f4 (score_cp=-18)
+
+01:20 Ply 12
+[01:20] Selected a6c5 after a completed search through depth 4, with a score of +21 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=0, piece_square_cp=9, pawn_structure_cp=-10, king_safety_cp=0, mobility_cp=6, total_cp=5
+Alternatives:
+1. b7b5 (score_cp=17)
+2. d8b6 (score_cp=17)
+3. h7h5 (score_cp=13)
+
+01:27 Ply 13
+[01:27] Selected d2d4 after a completed search through depth 4, with a score of -26 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=0, piece_square_cp=-15, pawn_structure_cp=-10, king_safety_cp=0, mobility_cp=-10, total_cp=-35
+Alternatives:
+1. f1g2 (score_cp=-27)
+2. f1h3 (score_cp=-27)
+3. h2h3 (score_cp=-28)
+
+01:33 Ply 14
+[01:33] Selected a8a3 after a completed search through depth 4, with a score of +6 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=0, piece_square_cp=-1, pawn_structure_cp=-10, king_safety_cp=-12, mobility_cp=6, total_cp=-17
+Alternatives:
+1. c5a4 (score_cp=6)
+2. c5e6 (score_cp=6)
+3. d8a5 (score_cp=6)
+
+01:40 Ply 15
+[01:40] Selected c3b1 after a completed search through depth 4, with a score of +180 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=0, piece_square_cp=-11, pawn_structure_cp=-10, king_safety_cp=-12, mobility_cp=4, total_cp=-29
+Alternatives:
+1. b2b7 (score_cp=139)
+2. c1d2 (score_cp=136)
+3. d1d2 (score_cp=125)
+
+01:48 Ply 16
+[01:48] Selected c5e4 after a completed search through depth 4, with a score of -114 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=0, piece_square_cp=-35, pawn_structure_cp=-10, king_safety_cp=-12, mobility_cp=-10, total_cp=-67
+Alternatives:
+1. g6g5 (score_cp=-120)
+2. h7h6 (score_cp=-126)
+3. d7d6 (score_cp=-128)
+
+01:55 Ply 17
+[01:55] Selected b1a3 after a completed search through depth 4, with a score of +120 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=0, piece_square_cp=-43, pawn_structure_cp=-10, king_safety_cp=-16, mobility_cp=-14, total_cp=-83
+Alternatives:
+1. g1f3 (score_cp=120)
+2. b2b4 (score_cp=118)
+3. f1g2 (score_cp=116)
+
+02:01 Ply 18
+[02:01] Selected d8a5 after a completed search through depth 4, with a score of -112 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=500, piece_square_cp=-32, pawn_structure_cp=-10, king_safety_cp=-16, mobility_cp=12, total_cp=454
+Alternatives:
+1. e7e6 (score_cp=-116)
+2. e4d2 (score_cp=-154)
+3. e7e5 (score_cp=-224)
+
+02:08 Ply 19
+[02:08] Selected c2c3 after a completed search through depth 4, with a score of +112 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=500, piece_square_cp=-32, pawn_structure_cp=-10, king_safety_cp=-26, mobility_cp=-10, total_cp=422
+Alternatives:
+1. c1d2 (score_cp=110)
+2. b2b4 (score_cp=-147)
+3. d1d2 (score_cp=-409)
+
+02:15 Ply 20
+[02:15] Selected a5a3 after a completed search through depth 4, with a score of -120 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=500, piece_square_cp=-25, pawn_structure_cp=-10, king_safety_cp=-16, mobility_cp=0, total_cp=449
+Alternatives:
+1. f8g7 (score_cp=-120)
+2. d7d5 (score_cp=-122)
+3. f7f6 (score_cp=-122)
+
+02:22 Ply 21
+[02:22] Selected d1b3 after a completed search through depth 4, with a score of +102 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=180, piece_square_cp=-36, pawn_structure_cp=-10, king_safety_cp=-16, mobility_cp=-4, total_cp=114
+Alternatives:
+1. b2b5 (score_cp=99)
+2. g1f3 (score_cp=93)
+3. d4d5 (score_cp=89)
+
+02:29 Ply 22
+[02:29] Selected e7e6 after a completed search through depth 4, with a score of -114 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=180, piece_square_cp=-36, pawn_structure_cp=-10, king_safety_cp=-14, mobility_cp=0, total_cp=120
+Alternatives:
+1. c6c5 (score_cp=-115)
+2. d7d6 (score_cp=-118)
+3. f7f5 (score_cp=-121)
+
+02:37 Ply 23
+[02:37] Selected b2b1 after a completed search through depth 3, with a score of +136 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=180, piece_square_cp=-44, pawn_structure_cp=-10, king_safety_cp=-4, mobility_cp=-10, total_cp=112
+Alternatives:
+1. b2c2 (score_cp=136)
+2. f2f3 (score_cp=136)
+3. d4d5 (score_cp=134)
+
+02:43 Ply 24
+[02:43] Selected a3a5 after a completed search through depth 4, with a score of -118 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=180, piece_square_cp=-46, pawn_structure_cp=-10, king_safety_cp=-4, mobility_cp=-8, total_cp=112
+Alternatives:
+1. a3a7 (score_cp=-118)
+2. a3d6 (score_cp=-118)
+3. a3b3 (score_cp=-119)
+
+02:51 Ply 25
+[02:51] Selected c1a3 after a completed search through depth 3, with a score of +118 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=180, piece_square_cp=-48, pawn_structure_cp=-10, king_safety_cp=-4, mobility_cp=-12, total_cp=106
+Alternatives:
+1. c1d2 (score_cp=118)
+2. d4d5 (score_cp=113)
+3. c1b2 (score_cp=102)
+
+02:58 Ply 26
+[02:58] Selected f8a3 after a completed search through depth 4, with a score of +331 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=180, piece_square_cp=-48, pawn_structure_cp=-10, king_safety_cp=0, mobility_cp=-10, total_cp=112
+Alternatives:
+1. a5a3 (score_cp=324)
+2. e4d2 (score_cp=318)
+3. e4c3 (score_cp=282)
+
+03:06 Ply 27
+[03:06] Selected g1f3 after a completed search through depth 4, with a score of -360 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=-150, piece_square_cp=-57, pawn_structure_cp=-10, king_safety_cp=-4, mobility_cp=-22, total_cp=-243
+Alternatives:
+1. b3c2 (score_cp=-363)
+2. b3d1 (score_cp=-363)
+3. b1d1 (score_cp=-366)
+
+03:12 Ply 28
+[03:12] Selected e4c3 after a completed search through depth 4, with a score of +360 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=-150, piece_square_cp=-33, pawn_structure_cp=-10, king_safety_cp=-4, mobility_cp=-16, total_cp=-213
+Alternatives:
+1. a5c3 (score_cp=359)
+2. e6e5 (score_cp=349)
+3. c6c5 (score_cp=345)
+
+03:19 Ply 29
+[03:19] Selected b3b6 after a completed search through depth 4, with a score of -360 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=-250, piece_square_cp=-29, pawn_structure_cp=-10, king_safety_cp=-4, mobility_cp=-16, total_cp=-309
+Alternatives:
+1. b1d1 (score_cp=-376)
+2. f3e5 (score_cp=-448)
+3. f1h3 (score_cp=-452)
+
+03:26 Ply 30
+[03:26] Selected a5b6 after a completed search through depth 4, with a score of +334 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=-250, piece_square_cp=-29, pawn_structure_cp=-10, king_safety_cp=-2, mobility_cp=-8, total_cp=-299
+Alternatives:
+1. a5a4 (score_cp=327)
+2. a5a8 (score_cp=325)
+3. a5e5 (score_cp=309)
+
+03:33 Ply 31
+[03:33] Selected b1b6 after a completed search through depth 4, with a score of -372 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=-1150, piece_square_cp=-36, pawn_structure_cp=-10, king_safety_cp=-4, mobility_cp=-28, total_cp=-1228
+Alternatives:
+1. e1d2 (score_cp=-389)
+2. f3g1 (score_cp=-390)
+3. b1b3 (score_cp=-398)
+
+03:40 Ply 32
+[03:40] Selected c3a2 after a completed search through depth 4, with a score of +373 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=-250, piece_square_cp=-21, pawn_structure_cp=-10, king_safety_cp=-4, mobility_cp=-4, total_cp=-289
+Alternatives:
+1. e6e5 (score_cp=373)
+2. g6g5 (score_cp=373)
+3. a3e7 (score_cp=372)
+
+03:47 Ply 33
+[03:47] Selected e2e4 after a completed search through depth 4, with a score of -391 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=-350, piece_square_cp=-1, pawn_structure_cp=-13, king_safety_cp=0, mobility_cp=4, total_cp=-360
+Alternatives:
+1. f1g2 (score_cp=-394)
+2. g3g4 (score_cp=-394)
+3. e1d2 (score_cp=-396)
+
+03:54 Ply 34
+[03:54] Selected a3b4 after a completed search through depth 4, with a score of +414 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=-350, piece_square_cp=18, pawn_structure_cp=-13, king_safety_cp=-12, mobility_cp=16, total_cp=-341
+Alternatives:
+1. d7d5 (score_cp=414)
+2. g8f6 (score_cp=405)
+3. f7f5 (score_cp=400)
+
+04:01 Ply 35
+[04:01] Selected e1e2 after a completed search through depth 4, with a score of -414 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=-350, piece_square_cp=8, pawn_structure_cp=-13, king_safety_cp=-22, mobility_cp=8, total_cp=-369
+Alternatives:
+1. e1d1 (score_cp=-417)
+2. b6b4 (score_cp=-454)
+3. f3d2 (score_cp=-502)
+
+04:08 Ply 36
+[04:08] Selected a2c1 after a completed search through depth 4, with a score of +424 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=-350, piece_square_cp=9, pawn_structure_cp=-13, king_safety_cp=-28, mobility_cp=0, total_cp=-382
+Alternatives:
+1. b4a5 (score_cp=424)
+2. f7f5 (score_cp=424)
+3. g8f6 (score_cp=420)
+
+04:14 Ply 37
+[04:14] Selected e2e3 after a completed search through depth 4, with a score of -337 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=-350, piece_square_cp=1, pawn_structure_cp=-13, king_safety_cp=-38, mobility_cp=-4, total_cp=-404
+Alternatives:
+1. e2d1 (score_cp=-355)
+
+04:21 Ply 38
+[04:21] Selected b4e1 after a completed search through depth 4, with a score of +346 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=-350, piece_square_cp=2, pawn_structure_cp=-13, king_safety_cp=-6, mobility_cp=4, total_cp=-363
+Alternatives:
+1. b4f8 (score_cp=346)
+2. e8e7 (score_cp=346)
+3. b4a3 (score_cp=339)
+
+04:27 Ply 39
+[04:27] Selected e3f4 after a completed search through depth 4, with a score of -28 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=-350, piece_square_cp=7, pawn_structure_cp=-13, king_safety_cp=-8, mobility_cp=18, total_cp=-346
+Alternatives:
+1. f3e1 (score_cp=-28)
+2. f1c4 (score_cp=-39)
+3. d4d5 (score_cp=-41)
+
+04:34 Ply 40
+[04:34] Selected e1f2 after a completed search through depth 4, with a score of +353 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=-350, piece_square_cp=7, pawn_structure_cp=-13, king_safety_cp=-28, mobility_cp=18, total_cp=-366
+Alternatives:
+1. e6e5 (score_cp=350)
+2. g6g5 (score_cp=349)
+3. e1a5 (score_cp=347)
+
+04:40 Ply 41
+[04:40] Selected f1c4 after a completed search through depth 4, with a score of -353 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=-450, piece_square_cp=0, pawn_structure_cp=-13, king_safety_cp=-32, mobility_cp=16, total_cp=-479
+Alternatives:
+1. f1h3 (score_cp=-353)
+2. b6b7 (score_cp=-354)
+3. f1g2 (score_cp=-354)
+
+04:47 Ply 42
+[04:47] Selected f2e1 after a completed search through depth 4, with a score of +374 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=-450, piece_square_cp=15, pawn_structure_cp=-13, king_safety_cp=-32, mobility_cp=28, total_cp=-452
+Alternatives:
+1. g6g5 (score_cp=374)
+2. d7d6 (score_cp=373)
+3. e8e7 (score_cp=373)
+
+04:54 Ply 43
+[04:54] Selected h1e1 after a completed search through depth 4, with a score of +25 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=-450, piece_square_cp=15, pawn_structure_cp=-13, king_safety_cp=-30, mobility_cp=22, total_cp=-456
+Alternatives:
+1. c4e6 (score_cp=14)
+2. b6b7 (score_cp=10)
+3. f4e3 (score_cp=-69)
+
+05:01 Ply 44
+[05:01] Selected d7d5 after a completed search through depth 4, with a score of -128 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=-120, piece_square_cp=28, pawn_structure_cp=-13, king_safety_cp=-28, mobility_cp=40, total_cp=-93
+Alternatives:
+1. g6g5 (score_cp=-129)
+2. e6e5 (score_cp=-130)
+3. f7f6 (score_cp=-143)
+
+05:07 Ply 45
+[05:07] Selected e4d5 after a completed search through depth 4, with a score of +177 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=-120, piece_square_cp=9, pawn_structure_cp=-13, king_safety_cp=-18, mobility_cp=36, total_cp=-106
+Alternatives:
+1. c4b5 (score_cp=170)
+2. b6b7 (score_cp=151)
+3. c4d5 (score_cp=104)
+
+05:14 Ply 46
+[05:14] Selected c6d5 after a completed search through depth 4, with a score of -193 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=-20, piece_square_cp=48, pawn_structure_cp=-45, king_safety_cp=-16, mobility_cp=40, total_cp=7
+Alternatives:
+1. c1d3 (score_cp=-196)
+2. g6g5 (score_cp=-197)
+3. c1e2 (score_cp=-205)
+
+05:20 Ply 47
+[05:20] Selected c4b5 after a completed search through depth 4, with a score of +215 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=-120, piece_square_cp=-2, pawn_structure_cp=-13, king_safety_cp=-18, mobility_cp=42, total_cp=-111
+Alternatives:
+1. c4a2 (score_cp=214)
+2. c4a6 (score_cp=214)
+3. f3g1 (score_cp=198)
+
+05:27 Ply 48
+[05:27] Selected e8e7 after a completed search through depth 4, with a score of -215 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=-120, piece_square_cp=-7, pawn_structure_cp=-13, king_safety_cp=-8, mobility_cp=34, total_cp=-114
+Alternatives:
+1. c8d7 (score_cp=-216)
+2. e8d8 (score_cp=-217)
+3. e8f8 (score_cp=-225)
+
+05:33 Ply 49
+[05:33] Selected e1c1 after a completed search through depth 4, with a score of +231 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=-120, piece_square_cp=-9, pawn_structure_cp=-13, king_safety_cp=-8, mobility_cp=36, total_cp=-114
+Alternatives:
+1. f4e5 (score_cp=230)
+2. b5e8 (score_cp=227)
+3. f4g5 (score_cp=227)
+
+05:40 Ply 50
+[05:40] Selected g8h6 after a completed search through depth 4, with a score of -217 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=200, piece_square_cp=6, pawn_structure_cp=-13, king_safety_cp=-10, mobility_cp=54, total_cp=237
+Alternatives:
+1. g6g5 (score_cp=-222)
+2. h7h6 (score_cp=-223)
+3. e7f8 (score_cp=-233)
+
+05:47 Ply 51
+[05:47] Selected f4g5 after a completed search through depth 4, with a score of +303 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=200, piece_square_cp=-2, pawn_structure_cp=-13, king_safety_cp=-14, mobility_cp=44, total_cp=215
+Alternatives:
+1. b5c6 (score_cp=285)
+2. c1c8 (score_cp=265)
+3. b6b7 (score_cp=250)
+
+05:53 Ply 52
+[05:53] Selected h6f5 after a completed search through depth 4, with a score of -303 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=200, piece_square_cp=-4, pawn_structure_cp=-13, king_safety_cp=-18, mobility_cp=44, total_cp=209
+Alternatives:
+1. f7f6 (score_cp=-304)
+2. f7f5 (score_cp=-309)
+3. h6g4 (score_cp=-320)
+
+06:00 Ply 53
+[06:00] Selected c1c7 after a completed search through depth 4, with a score of +335 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=200, piece_square_cp=-28, pawn_structure_cp=-13, king_safety_cp=-18, mobility_cp=40, total_cp=181
+Alternatives:
+1. b5e8 (score_cp=281)
+2. b5a6 (score_cp=279)
+3. b5c6 (score_cp=279)
+
+06:06 Ply 54
+[06:06] Selected e7d8 after a completed search through depth 4, with a score of -335 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=200, piece_square_cp=-22, pawn_structure_cp=-13, king_safety_cp=-8, mobility_cp=32, total_cp=189
+Alternatives:
+1. c8d7 (score_cp=-361)
+2. e7f8 (score_cp=-506)
+
+06:13 Ply 55
+[06:13] Selected c7f7 after a completed search through depth 4, with a score of +323 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=200, piece_square_cp=-20, pawn_structure_cp=-13, king_safety_cp=-4, mobility_cp=34, total_cp=197
+Alternatives:
+1. f3e5 (score_cp=323)
+2. h2h4 (score_cp=321)
+3. h2h3 (score_cp=317)
+
+06:19 Ply 56
+[06:19] Selected f5e7 after a completed search through depth 4, with a score of -313 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=300, piece_square_cp=-12, pawn_structure_cp=-13, king_safety_cp=-2, mobility_cp=30, total_cp=303
+Alternatives:
+1. f5h4 (score_cp=-315)
+2. h7h6 (score_cp=-327)
+3. f5g7 (score_cp=-333)
+
+06:26 Ply 57
+[06:26] Selected g5f6 after a completed search through depth 4, with a score of +323 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=300, piece_square_cp=-4, pawn_structure_cp=-13, king_safety_cp=-6, mobility_cp=32, total_cp=309
+Alternatives:
+1. h2h3 (score_cp=323)
+2. b5d3 (score_cp=322)
+3. g3g4 (score_cp=321)
+
+06:32 Ply 58
+[06:32] Selected e7f5 after a completed search through depth 4, with a score of -323 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=300, piece_square_cp=-4, pawn_structure_cp=-13, king_safety_cp=-6, mobility_cp=28, total_cp=305
+Alternatives:
+1. e6e5 (score_cp=-362)
+2. h7h5 (score_cp=-376)
+3. d8c7 (score_cp=-385)
+
+06:39 Ply 59
+[06:39] Selected g3g4 after a completed search through depth 4, with a score of +493 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=300, piece_square_cp=-12, pawn_structure_cp=-13, king_safety_cp=-2, mobility_cp=28, total_cp=301
+Alternatives:
+1. b6b7 (score_cp=456)
+2. b6e6 (score_cp=450)
+3. b5d7 (score_cp=438)
+
+06:45 Ply 60
+[06:45] Selected f5e7 after a completed search through depth 4, with a score of -665 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=300, piece_square_cp=-2, pawn_structure_cp=-13, king_safety_cp=-2, mobility_cp=30, total_cp=313
+Alternatives:
+1. f5g3 (score_cp=-676)
+2. e6e5 (score_cp=-683)
+3. f5d4 (score_cp=-696)
+
+06:52 Ply 61
+[06:52] Selected b6d6 after a completed search through depth 4, with a score of +680 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=300, piece_square_cp=6, pawn_structure_cp=-13, king_safety_cp=-6, mobility_cp=30, total_cp=317
+Alternatives:
+1. b5d3 (score_cp=677)
+2. f6g7 (score_cp=668)
+3. f3g1 (score_cp=665)
+
+06:58 Ply 62
+[06:58] Selected d8c7 after a completed search through depth 4, with a score of -680 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=300, piece_square_cp=9, pawn_structure_cp=-13, king_safety_cp=4, mobility_cp=34, total_cp=334
+Alternatives:
+1. c8d7 (score_cp=-993)
+
+07:05 Ply 63
+[07:05] Selected f6e5 after a completed search through depth 4, with a score of +672 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=300, piece_square_cp=9, pawn_structure_cp=-13, king_safety_cp=0, mobility_cp=32, total_cp=328
+Alternatives:
+1. f3g1 (score_cp=671)
+2. f6e7 (score_cp=665)
+3. f6g7 (score_cp=652)
+
+07:11 Ply 64
+[07:11] Selected c7b8 after a completed search through depth 4, with a score of -657 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=300, piece_square_cp=14, pawn_structure_cp=-13, king_safety_cp=-2, mobility_cp=34, total_cp=333
+Alternatives:
+1. h7h5 (score_cp=-658)
+2. h8d8 (score_cp=-660)
+3. h7h6 (score_cp=-662)
+
+07:18 Ply 65
+[07:18] Selected b5d7 after a completed search through depth 4, with a score of +657 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=300, piece_square_cp=18, pawn_structure_cp=-13, king_safety_cp=-26, mobility_cp=34, total_cp=313
+Alternatives:
+1. f7e7 (score_cp=657)
+2. e5f4 (score_cp=656)
+3. e5f6 (score_cp=656)
+
+07:25 Ply 66
+[07:25] Selected e7c6 after a completed search through depth 4, with a score of -445 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=300, piece_square_cp=18, pawn_structure_cp=-13, king_safety_cp=-22, mobility_cp=24, total_cp=307
+Alternatives:
+1. e7g8 (score_cp=-447)
+2. b8a7 (score_cp=-452)
+3. b8c7 (score_cp=-452)
+
+07:31 Ply 67
+[07:31] Selected d7c6 after a completed search through depth 4, with a score of +445 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=300, piece_square_cp=18, pawn_structure_cp=-13, king_safety_cp=-28, mobility_cp=10, total_cp=287
+Alternatives:
+1. e5e6 (score_cp=434)
+2. e5f6 (score_cp=421)
+3. e5f4 (score_cp=403)
+
+07:38 Ply 68
+[07:38] Selected b7c6 after a completed search through depth 4, with a score of -445 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=620, piece_square_cp=55, pawn_structure_cp=-13, king_safety_cp=-16, mobility_cp=34, total_cp=680
+Alternatives:
+1. h7h6 (score_cp=-445)
+2. h7h5 (score_cp=-447)
+3. h8e8 (score_cp=-451)
+
+07:44 Ply 69
+[07:44] Selected g4g5 after a completed search through depth 4, with a score of +450 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=290, piece_square_cp=24, pawn_structure_cp=-10, king_safety_cp=-6, mobility_cp=24, total_cp=322
+Alternatives:
+1. h2h4 (score_cp=450)
+2. f7c7 (score_cp=447)
+3. d6c6 (score_cp=446)
+
+07:51 Ply 70
+[07:51] Selected c8b7 after a completed search through depth 4, with a score of -428 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=290, piece_square_cp=34, pawn_structure_cp=-10, king_safety_cp=-6, mobility_cp=22, total_cp=330
+Alternatives:
+1. h7h6 (score_cp=-428)
+2. c8a6 (score_cp=-430)
+3. c6c5 (score_cp=-431)
+
+07:57 Ply 71
+[07:57] Selected d6e6 after a completed search through depth 4, with a score of +477 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=290, piece_square_cp=34, pawn_structure_cp=-10, king_safety_cp=-6, mobility_cp=18, total_cp=326
+Alternatives:
+1. e5f4 (score_cp=477)
+2. h2h4 (score_cp=474)
+3. h2h3 (score_cp=467)
+
+08:04 Ply 72
+[08:04] Selected b7a8 after a completed search through depth 4, with a score of -496 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=390, piece_square_cp=55, pawn_structure_cp=-10, king_safety_cp=-2, mobility_cp=22, total_cp=455
+Alternatives:
+1. h7h6 (score_cp=-523)
+2. c6c5 (score_cp=-527)
+3. h8c8 (score_cp=-534)
+
+08:10 Ply 73
+[08:10] Selected e5f4 after a completed search through depth 4, with a score of +560 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=390, piece_square_cp=65, pawn_structure_cp=-10, king_safety_cp=0, mobility_cp=28, total_cp=473
+Alternatives:
+1. h2h4 (score_cp=492)
+2. h2h3 (score_cp=485)
+3. f3d2 (score_cp=483)
+
+08:17 Ply 74
+[08:17] Selected b8c8 after a completed search through depth 4, with a score of -571 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=390, piece_square_cp=61, pawn_structure_cp=-10, king_safety_cp=14, mobility_cp=40, total_cp=495
+Alternatives:
+1. h8c8 (score_cp=-572)
+2. h8d8 (score_cp=-572)
+3. h8g8 (score_cp=-572)
+
+08:23 Ply 75
+[08:23] Selected f3e5 after a completed search through depth 4, with a score of +571 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=390, piece_square_cp=58, pawn_structure_cp=-10, king_safety_cp=14, mobility_cp=42, total_cp=494
+Alternatives:
+1. h2h4 (score_cp=513)
+2. h2h3 (score_cp=506)
+3. f7b7 (score_cp=500)
+
+08:30 Ply 76
+[08:30] Selected a8b7 after a completed search through depth 4, with a score of -624 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=390, piece_square_cp=74, pawn_structure_cp=-10, king_safety_cp=16, mobility_cp=34, total_cp=504
+Alternatives:
+1. c8b8 (score_cp=-624)
+2. c8d8 (score_cp=-624)
+3. c6c5 (score_cp=-631)
+
+08:36 Ply 77
+[08:36] Selected h2h4 after a completed search through depth 4, with a score of +628 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=390, piece_square_cp=64, pawn_structure_cp=-10, king_safety_cp=16, mobility_cp=30, total_cp=490
+Alternatives:
+1. h2h3 (score_cp=625)
+2. e6e7 (score_cp=621)
+3. f4g4 (score_cp=620)
+
+08:43 Ply 78
+[08:43] Selected c8b8 after a completed search through depth 4, with a score of -628 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=390, piece_square_cp=85, pawn_structure_cp=-10, king_safety_cp=16, mobility_cp=28, total_cp=509
+Alternatives:
+1. h8d8 (score_cp=-629)
+2. h7h6 (score_cp=-632)
+3. b7a8 (score_cp=-633)
+
+08:49 Ply 79
+[08:49] Selected e6c6 after a completed search through depth 4, with a score of +637 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=390, piece_square_cp=88, pawn_structure_cp=-10, king_safety_cp=12, mobility_cp=24, total_cp=504
+Alternatives:
+1. f4e3 (score_cp=637)
+2. e5c6 (score_cp=635)
+3. f4g4 (score_cp=632)
+
+08:56 Ply 80
+[08:56] Selected b7c6 after a completed search through depth 4, with a score of -637 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=490, piece_square_cp=105, pawn_structure_cp=0, king_safety_cp=16, mobility_cp=36, total_cp=647
+Alternatives:
+1. b7a8 (score_cp=-639)
+2. b8a7 (score_cp=-641)
+3. b7c8 (score_cp=-643)
+
+09:02 Ply 81
+[09:02] Selected e5c6 after a completed search through depth 4, with a score of +609 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=-10, piece_square_cp=94, pawn_structure_cp=0, king_safety_cp=14, mobility_cp=10, total_cp=108
+Alternatives:
+1. h4h5 (score_cp=586)
+2. f7c7 (score_cp=476)
+3. f7f6 (score_cp=476)
+
+09:09 Ply 82
+[09:09] Selected b8c8 after a completed search through depth 4, with a score of -609 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=320, piece_square_cp=99, pawn_structure_cp=0, king_safety_cp=24, mobility_cp=24, total_cp=467
+Alternatives:
+1. b8a8 (score_cp=-29998)
+
+09:16 Ply 83
+[09:16] Selected c6e7 after a completed search through depth 4, with a score of +612 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=320, piece_square_cp=94, pawn_structure_cp=0, king_safety_cp=18, mobility_cp=26, total_cp=458
+Alternatives:
+1. f4e5 (score_cp=612)
+2. c6a7 (score_cp=609)
+3. c6b4 (score_cp=603)
+
+09:22 Ply 84
+[09:22] Selected c8d8 after a completed search through depth 4, with a score of -612 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=320, piece_square_cp=94, pawn_structure_cp=0, king_safety_cp=16, mobility_cp=14, total_cp=444
+Alternatives:
+1. c8b8 (score_cp=-616)
+2. c8c7 (score_cp=-1055)
+3. c8d7 (score_cp=-1055)
+
+09:29 Ply 85
+[09:29] Selected e7d5 after a completed search through depth 4, with a score of +603 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=320, piece_square_cp=89, pawn_structure_cp=0, king_safety_cp=12, mobility_cp=16, total_cp=437
+Alternatives:
+1. f4g3 (score_cp=602)
+2. f4e3 (score_cp=600)
+3. f4e5 (score_cp=600)
+
+09:35 Ply 86
+[09:35] Selected h7h6 after a completed search through depth 4, with a score of -602 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=420, piece_square_cp=138, pawn_structure_cp=27, king_safety_cp=20, mobility_cp=32, total_cp=637
+Alternatives:
+1. d8e8 (score_cp=-604)
+2. h7h5 (score_cp=-609)
+3. h8e8 (score_cp=-612)
+
+09:42 Ply 87
+[09:42] Selected f7g7 after a completed search through depth 4, with a score of +714 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=420, piece_square_cp=127, pawn_structure_cp=27, king_safety_cp=18, mobility_cp=28, total_cp=620
+Alternatives:
+1. f7b7 (score_cp=626)
+2. f7c7 (score_cp=626)
+3. f4e4 (score_cp=625)
+
+09:48 Ply 88
+[09:48] Selected h6g5 after a completed search through depth 4, with a score of -739 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=420, piece_square_cp=125, pawn_structure_cp=27, king_safety_cp=18, mobility_cp=26, total_cp=616
+Alternatives:
+1. h8f8 (score_cp=-739)
+2. h6h5 (score_cp=-743)
+3. d8e8 (score_cp=-745)
+
+09:55 Ply 89
+[09:55] Selected h4g5 after a completed search through depth 4, with a score of +739 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=320, piece_square_cp=71, pawn_structure_cp=49, king_safety_cp=0, mobility_cp=16, total_cp=456
+Alternatives:
+1. f4g5 (score_cp=714)
+2. f4e3 (score_cp=600)
+3. f4e4 (score_cp=593)
+
+10:01 Ply 90
+[10:01] Selected h8e8 after a completed search through depth 4, with a score of -739 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=420, piece_square_cp=115, pawn_structure_cp=27, king_safety_cp=20, mobility_cp=16, total_cp=598
+Alternatives:
+1. h8f8 (score_cp=-739)
+2. d8c8 (score_cp=-740)
+3. d8e8 (score_cp=-741)
+
+10:08 Ply 91
+[10:08] Selected f4g4 after a completed search through depth 4, with a score of +759 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=420, piece_square_cp=110, pawn_structure_cp=27, king_safety_cp=14, mobility_cp=16, total_cp=587
+Alternatives:
+1. g7g6 (score_cp=759)
+2. g7g8 (score_cp=756)
+3. d5e7 (score_cp=752)
+
+10:14 Ply 92
+[10:14] Selected e8e4 after a completed search through depth 4, with a score of -574 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=420, piece_square_cp=105, pawn_structure_cp=27, king_safety_cp=18, mobility_cp=18, total_cp=588
+Alternatives:
+1. e8e2 (score_cp=-576)
+2. e8e1 (score_cp=-577)
+3. e8h8 (score_cp=-587)
+
+10:21 Ply 93
+[10:21] Selected d5f4 after a completed search through depth 4, with a score of +574 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=420, piece_square_cp=98, pawn_structure_cp=27, king_safety_cp=8, mobility_cp=18, total_cp=571
+Alternatives:
+1. g4f3 (score_cp=554)
+2. g4g3 (score_cp=552)
+3. g4h3 (score_cp=543)
+
+10:27 Ply 94
+[10:27] Selected d8c8 after a completed search through depth 4, with a score of -589 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=420, piece_square_cp=90, pawn_structure_cp=27, king_safety_cp=12, mobility_cp=20, total_cp=569
+Alternatives:
+1. d8e8 (score_cp=-589)
+2. e4d4 (score_cp=-589)
+3. e4e1 (score_cp=-729)
+
+10:34 Ply 95
+[10:34] Selected d4d5 after a completed search through depth 4, with a score of +771 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=420, piece_square_cp=95, pawn_structure_cp=27, king_safety_cp=12, mobility_cp=20, total_cp=574
+Alternatives:
+1. g7g8 (score_cp=769)
+2. g7e7 (score_cp=762)
+3. g4h4 (score_cp=740)
+
+10:40 Ply 96
+[10:40] Selected e4e1 after a completed search through depth 4, with a score of -764 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=420, piece_square_cp=106, pawn_structure_cp=48, king_safety_cp=12, mobility_cp=12, total_cp=598
+Alternatives:
+1. e4d4 (score_cp=-768)
+2. c8d8 (score_cp=-787)
+3. e4e3 (score_cp=-787)
+
+10:47 Ply 97
+[10:47] Selected g7g6 after a completed search through depth 4, with a score of +790 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=420, piece_square_cp=110, pawn_structure_cp=48, king_safety_cp=14, mobility_cp=8, total_cp=600
+Alternatives:
+1. d5d6 (score_cp=788)
+2. f4d3 (score_cp=783)
+3. g7e7 (score_cp=777)
+
+10:54 Ply 98
+[10:54] Selected c8b7 after a completed search through depth 4, with a score of -797 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=520, piece_square_cp=131, pawn_structure_cp=96, king_safety_cp=12, mobility_cp=10, total_cp=769
+Alternatives:
+1. c8c7 (score_cp=-797)
+2. c8d7 (score_cp=-797)
+3. e1c1 (score_cp=-797)
+
+11:00 Ply 99
+[11:00] Selected g6e6 after a completed search through depth 4, with a score of +819 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=520, piece_square_cp=131, pawn_structure_cp=96, king_safety_cp=20, mobility_cp=10, total_cp=777
+Alternatives:
+1. f4d3 (score_cp=813)
+2. f4g2 (score_cp=808)
+3. g6g7 (score_cp=799)
+
+11:07 Ply 100
+[11:07] Selected e1g1 after a completed search through depth 4, with a score of -818 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=520, piece_square_cp=135, pawn_structure_cp=96, king_safety_cp=20, mobility_cp=22, total_cp=793
+Alternatives:
+1. e1a1 (score_cp=-819)
+2. e1b1 (score_cp=-819)
+3. e1c1 (score_cp=-819)
+
+11:13 Ply 101
+[11:13] Selected g4f5 after a completed search through depth 4, with a score of +818 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=520, piece_square_cp=138, pawn_structure_cp=96, king_safety_cp=10, mobility_cp=26, total_cp=790
+Alternatives:
+1. g4h4 (score_cp=787)
+2. g4f3 (score_cp=780)
+3. f4g2 (score_cp=776)
+
+11:20 Ply 102
+[11:20] Selected b7c7 after a completed search through depth 4, with a score of -847 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=520, piece_square_cp=143, pawn_structure_cp=96, king_safety_cp=4, mobility_cp=24, total_cp=787
+Alternatives:
+1. g1g3 (score_cp=-847)
+2. g1c1 (score_cp=-852)
+3. b7c8 (score_cp=-853)
+
+11:26 Ply 103
+[11:26] Selected d5d6 after a completed search through depth 4, with a score of +848 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=520, piece_square_cp=138, pawn_structure_cp=96, king_safety_cp=4, mobility_cp=24, total_cp=782
+Alternatives:
+1. f4e2 (score_cp=848)
+2. f4h3 (score_cp=846)
+3. e6e7 (score_cp=835)
+
+11:33 Ply 104
+[11:33] Selected c7c6 after a completed search through depth 4, with a score of -848 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=520, piece_square_cp=149, pawn_structure_cp=123, king_safety_cp=6, mobility_cp=20, total_cp=818
+Alternatives:
+1. c7d8 (score_cp=-848)
+2. c7b6 (score_cp=-849)
+3. c7b7 (score_cp=-850)
+
+11:39 Ply 105
+[11:39] Selected g5g6 after a completed search through depth 4, with a score of +839 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=520, piece_square_cp=144, pawn_structure_cp=123, king_safety_cp=2, mobility_cp=20, total_cp=809
+Alternatives:
+1. f4e2 (score_cp=833)
+2. f4d5 (score_cp=821)
+3. f5e5 (score_cp=820)
+
+11:46 Ply 106
+[11:46] Selected g1g3 after a completed search through depth 4, with a score of -835 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=520, piece_square_cp=155, pawn_structure_cp=150, king_safety_cp=12, mobility_cp=12, total_cp=849
+Alternatives:
+1. c6c5 (score_cp=-842)
+2. c6b5 (score_cp=-843)
+3. g1e1 (score_cp=-846)
+
+11:52 Ply 107
+[11:52] Selected f4e2 after a completed search through depth 4, with a score of +856 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=520, piece_square_cp=153, pawn_structure_cp=150, king_safety_cp=12, mobility_cp=12, total_cp=847
+Alternatives:
+1. f4h5 (score_cp=847)
+2. f5e5 (score_cp=845)
+3. e6f6 (score_cp=837)
+
+11:59 Ply 108
+[11:59] Selected g3g2 after a completed search through depth 4, with a score of -855 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=520, piece_square_cp=145, pawn_structure_cp=150, king_safety_cp=10, mobility_cp=8, total_cp=833
+Alternatives:
+1. g3b3 (score_cp=-881)
+2. g3d3 (score_cp=-881)
+3. g3f3 (score_cp=-881)
+
+12:05 Ply 109
+[12:05] Selected e2d4 after a completed search through depth 4, with a score of +853 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=520, piece_square_cp=146, pawn_structure_cp=150, king_safety_cp=10, mobility_cp=16, total_cp=842
+Alternatives:
+1. e6e5 (score_cp=853)
+2. e6e4 (score_cp=852)
+3. e6e3 (score_cp=850)
+
+12:12 Ply 110
+[12:12] Selected c6d7 after a completed search through depth 4, with a score of -853 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=520, piece_square_cp=162, pawn_structure_cp=150, king_safety_cp=20, mobility_cp=12, total_cp=864
+Alternatives:
+1. c6b6 (score_cp=-861)
+2. c6b7 (score_cp=-864)
+3. c6c5 (score_cp=-880)
+
+12:18 Ply 111
+[12:18] Selected f5e5 after a completed search through depth 4, with a score of +865 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=520, piece_square_cp=162, pawn_structure_cp=150, king_safety_cp=20, mobility_cp=12, total_cp=864
+Alternatives:
+1. f5e4 (score_cp=857)
+2. f5f4 (score_cp=854)
+3. d4c6 (score_cp=852)
+
+12:25 Ply 112
+[12:25] Selected d7c8 after a completed search through depth 4, with a score of -865 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=520, piece_square_cp=167, pawn_structure_cp=150, king_safety_cp=26, mobility_cp=4, total_cp=867
+Alternatives:
+1. d7d8 (score_cp=-865)
+2. g2g4 (score_cp=-865)
+3. g2d2 (score_cp=-866)
+
+12:32 Ply 113
+[12:32] Selected e6e8 after a completed search through depth 4, with a score of +910 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=520, piece_square_cp=177, pawn_structure_cp=150, king_safety_cp=14, mobility_cp=4, total_cp=865
+Alternatives:
+1. d6d7 (score_cp=908)
+2. e6e7 (score_cp=881)
+3. e5d5 (score_cp=875)
+
+12:38 Ply 114
+[12:38] Selected c8d7 after a completed search through depth 4, with a score of -910 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=520, piece_square_cp=174, pawn_structure_cp=150, king_safety_cp=24, mobility_cp=14, total_cp=882
+Alternatives:
+1. c8b7 (score_cp=-911)
+
+12:45 Ply 115
+[12:45] Selected e8e7 after a completed search through depth 4, with a score of +1328 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=520, piece_square_cp=164, pawn_structure_cp=150, king_safety_cp=28, mobility_cp=18, total_cp=880
+Alternatives:
+1. g6g7 (score_cp=1160)
+2. e5d5 (score_cp=890)
+3. e8c8 (score_cp=889)
+
+12:51 Ply 116
+[12:51] Selected d7c8 after a completed search through depth 4, with a score of -1328 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=520, piece_square_cp=165, pawn_structure_cp=150, king_safety_cp=32, mobility_cp=10, total_cp=877
+Alternatives:
+1. d7d8 (score_cp=-1546)
+
+12:58 Ply 117
+[12:58] Selected d6d7 after a completed search through depth 4, with a score of +1328 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=520, piece_square_cp=175, pawn_structure_cp=150, king_safety_cp=20, mobility_cp=16, total_cp=881
+Alternatives:
+1. e7c7 (score_cp=1202)
+2. g6g7 (score_cp=994)
+3. e7e8 (score_cp=910)
+
+13:04 Ply 118
+[13:04] Selected c8c7 after a completed search through depth 4, with a score of -1328 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=520, piece_square_cp=186, pawn_structure_cp=183, king_safety_cp=10, mobility_cp=10, total_cp=909
+Alternatives:
+1. c8b7 (score_cp=-1337)
+2. c8d8 (score_cp=-29996)
+3. c8b8 (score_cp=-29998)
+
+13:11 Ply 119
+[13:11] Selected d4e6 after a completed search through depth 4, with a score of +1539 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=520, piece_square_cp=181, pawn_structure_cp=183, king_safety_cp=6, mobility_cp=10, total_cp=900
+Alternatives:
+1. g6g7 (score_cp=1196)
+2. d4c6 (score_cp=1179)
+3. e7e6 (score_cp=1158)
+
+13:17 Ply 120
+[13:17] Selected c7b6 after a completed search through depth 4, with a score of -1539 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=520, piece_square_cp=173, pawn_structure_cp=183, king_safety_cp=14, mobility_cp=8, total_cp=898
+Alternatives:
+1. c7b7 (score_cp=-1539)
+2. c7c6 (score_cp=-1539)
+3. c7b8 (score_cp=-29998)
+
+13:24 Ply 121
+[13:24] Selected d7d8q after a completed search through depth 4, with a score of +2070 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=520, piece_square_cp=173, pawn_structure_cp=183, king_safety_cp=4, mobility_cp=8, total_cp=888
+Alternatives:
+1. e6f4 (score_cp=2044)
+2. g6g7 (score_cp=1835)
+3. e7f7 (score_cp=1555)
+
+13:30 Ply 122
+[13:30] Selected b6a6 after a completed search through depth 4, with a score of -2070 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=1320, piece_square_cp=102, pawn_structure_cp=75, king_safety_cp=20, mobility_cp=38, total_cp=1555
+Alternatives:
+1. b6b5 (score_cp=-2070)
+2. b6c6 (score_cp=-2072)
+
+13:37 Ply 123
+[13:37] Selected d8a8 after a completed search through depth 4, with a score of +2108 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=1320, piece_square_cp=105, pawn_structure_cp=75, king_safety_cp=8, mobility_cp=38, total_cp=1546
+Alternatives:
+1. d8d2 (score_cp=2082)
+2. d8d5 (score_cp=2082)
+3. e6f4 (score_cp=2056)
+
+13:43 Ply 124
+[13:43] Selected a6b5 after a completed search through depth 4, with a score of -2108 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=1320, piece_square_cp=99, pawn_structure_cp=75, king_safety_cp=16, mobility_cp=40, total_cp=1550
+Alternatives:
+1. a6b6 (score_cp=-2110)
+
+13:50 Ply 125
+[13:50] Selected a8g2 after a completed search through depth 4, with a score of +2767 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=1320, piece_square_cp=94, pawn_structure_cp=75, king_safety_cp=10, mobility_cp=40, total_cp=1539
+Alternatives:
+1. g6g7 (score_cp=2233)
+2. a8b7 (score_cp=2124)
+3. a8d5 (score_cp=2108)
+
+13:56 Ply 126
+[13:56] Selected b5a4 after a completed search through depth 4, with a score of -2767 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=1820, piece_square_cp=109, pawn_structure_cp=75, king_safety_cp=4, mobility_cp=64, total_cp=2072
+Alternatives:
+1. b5a5 (score_cp=-2767)
+2. b5a6 (score_cp=-2767)
+3. b5b4 (score_cp=-2767)
+
+14:03 Ply 127
+[14:03] Selected e6d4 after a completed search through depth 4, with a score of +2783 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=1820, piece_square_cp=113, pawn_structure_cp=75, king_safety_cp=0, mobility_cp=64, total_cp=2072
+Alternatives:
+1. e7b7 (score_cp=2783)
+2. g2d2 (score_cp=2782)
+3. g2f1 (score_cp=2781)
+
+14:10 Ply 128
+[14:10] Selected a4b4 after a completed search through depth 4, with a score of -2779 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=1820, piece_square_cp=121, pawn_structure_cp=75, king_safety_cp=4, mobility_cp=66, total_cp=2086
+Alternatives:
+1. a4a3 (score_cp=-2783)
+2. a4a5 (score_cp=-2783)
+
+14:16 Ply 129
+[14:16] Selected g2b2 after a completed search through depth 4, with a score of +2790 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=1820, piece_square_cp=117, pawn_structure_cp=75, king_safety_cp=4, mobility_cp=66, total_cp=2082
+Alternatives:
+1. g2d2 (score_cp=2790)
+2. e5d5 (score_cp=2789)
+3. g2e2 (score_cp=2789)
+
+14:23 Ply 130
+[14:23] Selected b4a4 after a completed search through depth 4, with a score of -2785 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=1820, piece_square_cp=117, pawn_structure_cp=75, king_safety_cp=18, mobility_cp=66, total_cp=2096
+Alternatives:
+1. b4a5 (score_cp=-2790)
+2. b4c4 (score_cp=-2795)
+3. b4c5 (score_cp=-29998)
+
+14:29 Ply 131
+[14:29] Selected e7a7 after a completed search through depth 4, with a score of +29999 centipawns from the moving side's perspective.
+Evaluation (centipawns): material_cp=1820, piece_square_cp=121, pawn_structure_cp=75, king_safety_cp=12, mobility_cp=66, total_cp=2094
+Alternatives:
+1. e5d5 (score_cp=2800)
+2. e7c7 (score_cp=2799)
+3. e7f7 (score_cp=2799)
+

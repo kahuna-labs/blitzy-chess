@@ -1,0 +1,28 @@
+{
+  "BACKEND_PORT": 8000,
+  "BACKEND_CORS_ALLOWED_ORIGIN": "http://localhost:5173",
+  "BACKEND_OPENING_BOOK_PATH": "backend/resources/polyglot-opening-book.bin",
+  "BACKEND_SYZYGY_TABLEBASE_PATH": "backend/resources/syzygy",
+  "AI_TIERS": {
+    "easy": {
+      "depth": 4,
+      "time_budget_seconds": 3
+    },
+    "medium": {
+      "depth": 6,
+      "time_budget_seconds": 8
+    },
+    "hard": {
+      "depth": 8,
+      "time_budget_seconds": 15
+    }
+  },
+  "MIN_AI_DELAY_MS": 1500,
+  "MULTIPLAYER_DISCONNECT_TIMEOUT_SECONDS": 60,
+  "FRONTEND_PORT": 5173,
+  "VITE_BACKEND_PROXY_PORT": 8000,
+  "FRONTEND_WS_API_BASE": "ws://localhost:8000",
+  "SELF_PLAY_APPLICATION_ADDRESS": "http://localhost:8000",
+  "SELF_PLAY_AI_TIER": "easy",
+  "SELF_PLAY_MOVE_DELAY_MS": 5000
+}
